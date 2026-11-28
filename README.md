@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-11-28` | [🐥 Building a Safe Image Proxy in Phoenix](https://www.yellowduck.be/posts/building-a-safe-image-proxy-in-phoenix)  
+- `2026-11-28` | [🔗 Introducing Mishka CMS: How We Built a Runtime CMS on Phoenix LiveView](https://www.yellowduck.be/posts/introducing-mishka-cms-how-we-built-a-runtime-cms-on-phoenix-liveview)  
 - `2026-11-28` | [🔗 If your Team Is Happy, Are You Doing a Good Job?](https://www.yellowduck.be/posts/if-your-team-is-happy-are-you-doing-a-good-job)  
 - `2026-11-27` | [🔗 Do Web Components Have a Future if Nobody Is Writing Them?](https://www.yellowduck.be/posts/do-web-components-have-a-future-if-nobody-is-writing-them)  
 - `2026-11-27` | [🔗 Giving a Codebase a Memory](https://www.yellowduck.be/posts/giving-a-codebase-a-memory)  
@@ -17,7 +19,5 @@
 - `2026-11-26` | [🔗 Elixir at Ramp 🧪](https://www.yellowduck.be/posts/elixir-at-ramp)  
 - `2026-11-26` | [🔗 Zero-downtime deployments](https://www.yellowduck.be/posts/zero-downtime-deployments)  
 - `2026-11-25` | [🔗 On the Foolishness of “Natural Language Programming”](https://www.yellowduck.be/posts/on-the-foolishness-of-natural-language-programming)  
-- `2026-11-25` | [🔗 Error Handling in Elixir](https://www.yellowduck.be/posts/error-handling-in-elixir)  
-- `2026-11-25` | [🔗 How to Create an Easier Recommendation System with Elixir](https://www.yellowduck.be/posts/how-to-create-an-easier-recommendation-system-with-elixir)  
 
 <!-- BLOG-POST-LIST:END -->
