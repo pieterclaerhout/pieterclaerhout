@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-11-29` | [🔗 From 27 Minutes to 4: Cutting CI Build Time by 85%](https://www.yellowduck.be/posts/from-27-minutes-to-4-cutting-ci-build-time-by-85)  
 - `2026-11-28` | [🐥 Building a Safe Image Proxy in Phoenix](https://www.yellowduck.be/posts/building-a-safe-image-proxy-in-phoenix)  
 - `2026-11-28` | [🔗 Introducing Mishka CMS: How We Built a Runtime CMS on Phoenix LiveView](https://www.yellowduck.be/posts/introducing-mishka-cms-how-we-built-a-runtime-cms-on-phoenix-liveview)  
 - `2026-11-28` | [🔗 If your Team Is Happy, Are You Doing a Good Job?](https://www.yellowduck.be/posts/if-your-team-is-happy-are-you-doing-a-good-job)  
@@ -18,6 +19,5 @@
 - `2026-11-26` | [🐥 A tiny, self-invalidating cache in Elixir with ETS](https://www.yellowduck.be/posts/a-tiny-self-invalidating-cache-in-elixir-with-ets)  
 - `2026-11-26` | [🔗 Elixir at Ramp 🧪](https://www.yellowduck.be/posts/elixir-at-ramp)  
 - `2026-11-26` | [🔗 Zero-downtime deployments](https://www.yellowduck.be/posts/zero-downtime-deployments)  
-- `2026-11-25` | [🔗 On the Foolishness of “Natural Language Programming”](https://www.yellowduck.be/posts/on-the-foolishness-of-natural-language-programming)  
 
 <!-- BLOG-POST-LIST:END -->
