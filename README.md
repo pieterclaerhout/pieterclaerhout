@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-11-29` | [🔗 Sort Git branches by date](https://www.yellowduck.be/posts/sort-git-branches-by-date)  
+- `2026-11-29` | [🔗 Your Phoenix App Has Two Trust Stores](https://www.yellowduck.be/posts/your-phoenix-app-has-two-trust-stores)  
 - `2026-11-29` | [🔗 From 27 Minutes to 4: Cutting CI Build Time by 85%](https://www.yellowduck.be/posts/from-27-minutes-to-4-cutting-ci-build-time-by-85)  
 - `2026-11-28` | [🐥 Building a Safe Image Proxy in Phoenix](https://www.yellowduck.be/posts/building-a-safe-image-proxy-in-phoenix)  
 - `2026-11-28` | [🔗 Introducing Mishka CMS: How We Built a Runtime CMS on Phoenix LiveView](https://www.yellowduck.be/posts/introducing-mishka-cms-how-we-built-a-runtime-cms-on-phoenix-liveview)  
@@ -17,7 +19,5 @@
 - `2026-11-27` | [🔗 Giving a Codebase a Memory](https://www.yellowduck.be/posts/giving-a-codebase-a-memory)  
 - `2026-11-27` | [🔗 An RV on a Bike](https://www.yellowduck.be/posts/an-rv-on-a-bike)  
 - `2026-11-26` | [🐥 A tiny, self-invalidating cache in Elixir with ETS](https://www.yellowduck.be/posts/a-tiny-self-invalidating-cache-in-elixir-with-ets)  
-- `2026-11-26` | [🔗 Elixir at Ramp 🧪](https://www.yellowduck.be/posts/elixir-at-ramp)  
-- `2026-11-26` | [🔗 Zero-downtime deployments](https://www.yellowduck.be/posts/zero-downtime-deployments)  
 
 <!-- BLOG-POST-LIST:END -->
