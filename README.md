@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-11-30` | [🔗 From Cinema Ticket to Website with MCP](https://www.yellowduck.be/posts/from-cinema-ticket-to-website-with-mcp)  
 - `2026-11-29` | [🔗 Sort Git branches by date](https://www.yellowduck.be/posts/sort-git-branches-by-date)  
 - `2026-11-29` | [🔗 Your Phoenix App Has Two Trust Stores](https://www.yellowduck.be/posts/your-phoenix-app-has-two-trust-stores)  
 - `2026-11-29` | [🔗 From 27 Minutes to 4: Cutting CI Build Time by 85%](https://www.yellowduck.be/posts/from-27-minutes-to-4-cutting-ci-build-time-by-85)  
@@ -18,6 +19,5 @@
 - `2026-11-27` | [🔗 Do Web Components Have a Future if Nobody Is Writing Them?](https://www.yellowduck.be/posts/do-web-components-have-a-future-if-nobody-is-writing-them)  
 - `2026-11-27` | [🔗 Giving a Codebase a Memory](https://www.yellowduck.be/posts/giving-a-codebase-a-memory)  
 - `2026-11-27` | [🔗 An RV on a Bike](https://www.yellowduck.be/posts/an-rv-on-a-bike)  
-- `2026-11-26` | [🐥 A tiny, self-invalidating cache in Elixir with ETS](https://www.yellowduck.be/posts/a-tiny-self-invalidating-cache-in-elixir-with-ets)  
 
 <!-- BLOG-POST-LIST:END -->
