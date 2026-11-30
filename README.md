@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-11-30` | [🐥 Auto-assign new issues and pull requests with GitHub Actions](https://www.yellowduck.be/posts/auto-assign-new-issues-and-pull-requests-with-github-actions)  
+- `2026-11-30` | [🔗 Why DDD Is More Important Than Ever](https://www.yellowduck.be/posts/why-ddd-is-more-important-than-ever)  
 - `2026-11-30` | [🔗 From Cinema Ticket to Website with MCP](https://www.yellowduck.be/posts/from-cinema-ticket-to-website-with-mcp)  
 - `2026-11-29` | [🔗 Sort Git branches by date](https://www.yellowduck.be/posts/sort-git-branches-by-date)  
 - `2026-11-29` | [🔗 Your Phoenix App Has Two Trust Stores](https://www.yellowduck.be/posts/your-phoenix-app-has-two-trust-stores)  
@@ -17,7 +19,5 @@
 - `2026-11-28` | [🔗 Introducing Mishka CMS: How We Built a Runtime CMS on Phoenix LiveView](https://www.yellowduck.be/posts/introducing-mishka-cms-how-we-built-a-runtime-cms-on-phoenix-liveview)  
 - `2026-11-28` | [🔗 If your Team Is Happy, Are You Doing a Good Job?](https://www.yellowduck.be/posts/if-your-team-is-happy-are-you-doing-a-good-job)  
 - `2026-11-27` | [🔗 Do Web Components Have a Future if Nobody Is Writing Them?](https://www.yellowduck.be/posts/do-web-components-have-a-future-if-nobody-is-writing-them)  
-- `2026-11-27` | [🔗 Giving a Codebase a Memory](https://www.yellowduck.be/posts/giving-a-codebase-a-memory)  
-- `2026-11-27` | [🔗 An RV on a Bike](https://www.yellowduck.be/posts/an-rv-on-a-bike)  
 
 <!-- BLOG-POST-LIST:END -->
