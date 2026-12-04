@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-04` | [🐥 Laravel Rust and Go: Reinventing Laravel in Other Languages?](https://www.yellowduck.be/posts/laravel-rust-and-go-reinventing-laravel-in-other-languages)  
+- `2026-12-04` | [🔗 I Don&#39;t Write Code Anymore](https://www.yellowduck.be/posts/i-dont-write-code-anymore)  
 - `2026-12-04` | [🔗 The Last Technical Interview](https://www.yellowduck.be/posts/the-last-technical-interview)  
 - `2026-12-03` | [🔗 Understand team effectiveness](https://www.yellowduck.be/posts/understand-team-effectiveness)  
 - `2026-12-03` | [🔗 Claude for Legal](https://www.yellowduck.be/posts/claude-for-legal)  
@@ -17,7 +19,5 @@
 - `2026-12-02` | [🔗 How to Be More Ambitious: A Tutorial for Humans with Models](https://www.yellowduck.be/posts/how-to-be-more-ambitious-a-tutorial-for-humans-with-models)  
 - `2026-12-02` | [🔗 How the Claude Code team does code review](https://www.yellowduck.be/posts/how-the-claude-code-team-does-code-review)  
 - `2026-12-01` | [🔗 What a Good “AI” Policy Looks Like](https://www.yellowduck.be/posts/what-a-good-ai-policy-looks-like)  
-- `2026-12-01` | [🔗 How to review AI code without reading the code](https://www.yellowduck.be/posts/how-to-review-ai-code-without-reading-the-code)  
-- `2026-12-01` | [🔗 From Tailwind to StyleX](https://www.yellowduck.be/posts/from-tailwind-to-stylex)  
 
 <!-- BLOG-POST-LIST:END -->
