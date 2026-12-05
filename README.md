@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-05` | [🔗 Get Grilled Before You Write the Spec](https://www.yellowduck.be/posts/get-grilled-before-you-write-the-spec)  
 - `2026-12-04` | [🐥 Laravel Rust and Go: Reinventing Laravel in Other Languages?](https://www.yellowduck.be/posts/laravel-rust-and-go-reinventing-laravel-in-other-languages)  
 - `2026-12-04` | [🔗 I Don&#39;t Write Code Anymore](https://www.yellowduck.be/posts/i-dont-write-code-anymore)  
 - `2026-12-04` | [🔗 The Last Technical Interview](https://www.yellowduck.be/posts/the-last-technical-interview)  
@@ -18,6 +19,5 @@
 - `2026-12-02` | [🐥 Apt Says the PHP PPA “Changed Its Label”: What It Means and What to Do](https://www.yellowduck.be/posts/apt-says-the-php-ppa-changed-its-label-what-it-means-and-what-to-do)  
 - `2026-12-02` | [🔗 How to Be More Ambitious: A Tutorial for Humans with Models](https://www.yellowduck.be/posts/how-to-be-more-ambitious-a-tutorial-for-humans-with-models)  
 - `2026-12-02` | [🔗 How the Claude Code team does code review](https://www.yellowduck.be/posts/how-the-claude-code-team-does-code-review)  
-- `2026-12-01` | [🔗 What a Good “AI” Policy Looks Like](https://www.yellowduck.be/posts/what-a-good-ai-policy-looks-like)  
 
 <!-- BLOG-POST-LIST:END -->
