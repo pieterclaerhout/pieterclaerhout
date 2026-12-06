@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-06` | [🔗 Looking for a Job? Start a Blog.](https://www.yellowduck.be/posts/looking-for-a-job-start-a-blog)  
 - `2026-12-05` | [🔗 PHP2Shell: You Patched, but Were You Hit? A Read-Only Triage Script for Your Server](https://www.yellowduck.be/posts/php2shell-you-patched-but-were-you-hit-a-read-only-triage-script-for-your-server)  
 - `2026-12-05` | [🔗 Mishka Chelekom v0.0.10 Galaxy: Phoenix, Headless and Mobile UI](https://www.yellowduck.be/posts/mishka-chelekom-v0-0-10-galaxy-phoenix-headless-and-mobile-ui)  
 - `2026-12-05` | [🔗 Get Grilled Before You Write the Spec](https://www.yellowduck.be/posts/get-grilled-before-you-write-the-spec)  
@@ -18,6 +19,5 @@
 - `2026-12-03` | [🔗 Understand team effectiveness](https://www.yellowduck.be/posts/understand-team-effectiveness)  
 - `2026-12-03` | [🔗 Claude for Legal](https://www.yellowduck.be/posts/claude-for-legal)  
 - `2026-12-03` | [🔗 Don&#39;t size teams, size loops](https://www.yellowduck.be/posts/dont-size-teams-size-loops)  
-- `2026-12-02` | [🐥 Apt Says the PHP PPA “Changed Its Label”: What It Means and What to Do](https://www.yellowduck.be/posts/apt-says-the-php-ppa-changed-its-label-what-it-means-and-what-to-do)  
 
 <!-- BLOG-POST-LIST:END -->
