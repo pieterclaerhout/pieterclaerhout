@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-07` | [🔗 Architectures That Enable Shared Code Ownership and Collaboration Across Many Teams](https://www.yellowduck.be/posts/architectures-that-enable-shared-code-ownership-and-collaboration-across-many-teams)  
 - `2026-12-06` | [🐥 Understanding the Different Dimensions of Safety](https://www.yellowduck.be/posts/understanding-the-different-dimensions-of-safety)  
 - `2026-12-06` | [🔗 Postgres 19 Is Late, and It&#39;s AI&#39;s Fault](https://www.yellowduck.be/posts/postgres-19-is-late-and-its-ais-fault)  
 - `2026-12-06` | [🔗 Looking for a Job? Start a Blog.](https://www.yellowduck.be/posts/looking-for-a-job-start-a-blog)  
@@ -18,6 +19,5 @@
 - `2026-12-04` | [🐥 Laravel Rust and Go: Reinventing Laravel in Other Languages?](https://www.yellowduck.be/posts/laravel-rust-and-go-reinventing-laravel-in-other-languages)  
 - `2026-12-04` | [🔗 I Don&#39;t Write Code Anymore](https://www.yellowduck.be/posts/i-dont-write-code-anymore)  
 - `2026-12-04` | [🔗 The Last Technical Interview](https://www.yellowduck.be/posts/the-last-technical-interview)  
-- `2026-12-03` | [🔗 Understand team effectiveness](https://www.yellowduck.be/posts/understand-team-effectiveness)  
 
 <!-- BLOG-POST-LIST:END -->
