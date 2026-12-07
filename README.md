@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-07` | [🔗 Building an AI-Native Engineering Org](https://www.yellowduck.be/posts/building-an-ai-native-engineering-org)  
+- `2026-12-07` | [🔗 A Better Way to Handle Select Behaviour](https://www.yellowduck.be/posts/a-better-way-to-handle-select-behaviour)  
 - `2026-12-07` | [🔗 Architectures That Enable Shared Code Ownership and Collaboration Across Many Teams](https://www.yellowduck.be/posts/architectures-that-enable-shared-code-ownership-and-collaboration-across-many-teams)  
 - `2026-12-06` | [🐥 Understanding the Different Dimensions of Safety](https://www.yellowduck.be/posts/understanding-the-different-dimensions-of-safety)  
 - `2026-12-06` | [🔗 Postgres 19 Is Late, and It&#39;s AI&#39;s Fault](https://www.yellowduck.be/posts/postgres-19-is-late-and-its-ais-fault)  
@@ -17,7 +19,5 @@
 - `2026-12-05` | [🔗 Mishka Chelekom v0.0.10 Galaxy: Phoenix, Headless and Mobile UI](https://www.yellowduck.be/posts/mishka-chelekom-v0-0-10-galaxy-phoenix-headless-and-mobile-ui)  
 - `2026-12-05` | [🔗 Get Grilled Before You Write the Spec](https://www.yellowduck.be/posts/get-grilled-before-you-write-the-spec)  
 - `2026-12-04` | [🐥 Laravel Rust and Go: Reinventing Laravel in Other Languages?](https://www.yellowduck.be/posts/laravel-rust-and-go-reinventing-laravel-in-other-languages)  
-- `2026-12-04` | [🔗 I Don&#39;t Write Code Anymore](https://www.yellowduck.be/posts/i-dont-write-code-anymore)  
-- `2026-12-04` | [🔗 The Last Technical Interview](https://www.yellowduck.be/posts/the-last-technical-interview)  
 
 <!-- BLOG-POST-LIST:END -->
