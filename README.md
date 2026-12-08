@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-08` | [🔗 The Five Dysfunctions of a Team](https://www.yellowduck.be/posts/the-five-dysfunctions-of-a-team)  
 - `2026-12-07` | [🔗 Building an AI-Native Engineering Org](https://www.yellowduck.be/posts/building-an-ai-native-engineering-org)  
 - `2026-12-07` | [🔗 A Better Way to Handle Select Behaviour](https://www.yellowduck.be/posts/a-better-way-to-handle-select-behaviour)  
 - `2026-12-07` | [🔗 Architectures That Enable Shared Code Ownership and Collaboration Across Many Teams](https://www.yellowduck.be/posts/architectures-that-enable-shared-code-ownership-and-collaboration-across-many-teams)  
@@ -18,6 +19,5 @@
 - `2026-12-05` | [🔗 PHP2Shell: You Patched, but Were You Hit? A Read-Only Triage Script for Your Server](https://www.yellowduck.be/posts/php2shell-you-patched-but-were-you-hit-a-read-only-triage-script-for-your-server)  
 - `2026-12-05` | [🔗 Mishka Chelekom v0.0.10 Galaxy: Phoenix, Headless and Mobile UI](https://www.yellowduck.be/posts/mishka-chelekom-v0-0-10-galaxy-phoenix-headless-and-mobile-ui)  
 - `2026-12-05` | [🔗 Get Grilled Before You Write the Spec](https://www.yellowduck.be/posts/get-grilled-before-you-write-the-spec)  
-- `2026-12-04` | [🐥 Laravel Rust and Go: Reinventing Laravel in Other Languages?](https://www.yellowduck.be/posts/laravel-rust-and-go-reinventing-laravel-in-other-languages)  
 
 <!-- BLOG-POST-LIST:END -->
