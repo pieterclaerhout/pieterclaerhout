@@ -9,6 +9,9 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-09` | [🔗 How to Build a Command-Line Weather App with Python](https://www.yellowduck.be/posts/how-to-build-a-command-line-weather-app-with-python)  
+- `2026-12-09` | [🔗 Getting Good at AI Takes Time and Practice](https://www.yellowduck.be/posts/getting-good-at-ai-takes-time-and-practice)  
+- `2026-12-09` | [🔗 Resending Is Cheap, Rebuilding Is Expensive](https://www.yellowduck.be/posts/resending-is-cheap-rebuilding-is-expensive)  
 - `2026-12-08` | [🐥 Diagnosing a Slow Phoenix Page with a Remote Shell, and Fixing It with a Cache](https://www.yellowduck.be/posts/diagnosing-a-slow-phoenix-page-with-a-remote-shell-and-fixing-it-with-a-cache)  
 - `2026-12-08` | [🔗 Making Agents Fast: What I&#39;ve Learnt over the Last 12 Months](https://www.yellowduck.be/posts/making-agents-fast-what-ive-learnt-over-the-last-12-months)  
 - `2026-12-08` | [🔗 The Five Dysfunctions of a Team](https://www.yellowduck.be/posts/the-five-dysfunctions-of-a-team)  
@@ -16,8 +19,5 @@
 - `2026-12-07` | [🔗 A Better Way to Handle Select Behaviour](https://www.yellowduck.be/posts/a-better-way-to-handle-select-behaviour)  
 - `2026-12-07` | [🔗 Architectures That Enable Shared Code Ownership and Collaboration Across Many Teams](https://www.yellowduck.be/posts/architectures-that-enable-shared-code-ownership-and-collaboration-across-many-teams)  
 - `2026-12-06` | [🐥 Understanding the Different Dimensions of Safety](https://www.yellowduck.be/posts/understanding-the-different-dimensions-of-safety)  
-- `2026-12-06` | [🔗 Postgres 19 Is Late, and It&#39;s AI&#39;s Fault](https://www.yellowduck.be/posts/postgres-19-is-late-and-its-ais-fault)  
-- `2026-12-06` | [🔗 Looking for a Job? Start a Blog.](https://www.yellowduck.be/posts/looking-for-a-job-start-a-blog)  
-- `2026-12-05` | [🔗 PHP2Shell: You Patched, but Were You Hit? A Read-Only Triage Script for Your Server](https://www.yellowduck.be/posts/php2shell-you-patched-but-were-you-hit-a-read-only-triage-script-for-your-server)  
 
 <!-- BLOG-POST-LIST:END -->
