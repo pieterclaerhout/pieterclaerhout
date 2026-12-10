@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-10` | [🔗 Understanding the Ash Action Lifecycle](https://www.yellowduck.be/posts/understanding-the-ash-action-lifecycle)  
 - `2026-12-09` | [🔗 How to Build a Command-Line Weather App with Python](https://www.yellowduck.be/posts/how-to-build-a-command-line-weather-app-with-python)  
 - `2026-12-09` | [🔗 Getting Good at AI Takes Time and Practice](https://www.yellowduck.be/posts/getting-good-at-ai-takes-time-and-practice)  
 - `2026-12-09` | [🔗 Resending Is Cheap, Rebuilding Is Expensive](https://www.yellowduck.be/posts/resending-is-cheap-rebuilding-is-expensive)  
@@ -18,6 +19,5 @@
 - `2026-12-07` | [🔗 Building an AI-Native Engineering Org](https://www.yellowduck.be/posts/building-an-ai-native-engineering-org)  
 - `2026-12-07` | [🔗 A Better Way to Handle Select Behaviour](https://www.yellowduck.be/posts/a-better-way-to-handle-select-behaviour)  
 - `2026-12-07` | [🔗 Architectures That Enable Shared Code Ownership and Collaboration Across Many Teams](https://www.yellowduck.be/posts/architectures-that-enable-shared-code-ownership-and-collaboration-across-many-teams)  
-- `2026-12-06` | [🐥 Understanding the Different Dimensions of Safety](https://www.yellowduck.be/posts/understanding-the-different-dimensions-of-safety)  
 
 <!-- BLOG-POST-LIST:END -->
