@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-10` | [🐥 Running a command on many SSH hosts from a Makefile &lpar;and the `$1` trap&rpar;](https://www.yellowduck.be/posts/running-a-command-on-many-ssh-hosts-from-a-makefile-and-the-1-trap)  
+- `2026-12-10` | [🔗 Exploring OTP Patterns for Agentic Workflows](https://www.yellowduck.be/posts/exploring-otp-patterns-for-agentic-workflows)  
 - `2026-12-10` | [🔗 Understanding the Ash Action Lifecycle](https://www.yellowduck.be/posts/understanding-the-ash-action-lifecycle)  
 - `2026-12-09` | [🔗 How to Build a Command-Line Weather App with Python](https://www.yellowduck.be/posts/how-to-build-a-command-line-weather-app-with-python)  
 - `2026-12-09` | [🔗 Getting Good at AI Takes Time and Practice](https://www.yellowduck.be/posts/getting-good-at-ai-takes-time-and-practice)  
@@ -17,7 +19,5 @@
 - `2026-12-08` | [🔗 Making Agents Fast: What I&#39;ve Learnt over the Last 12 Months](https://www.yellowduck.be/posts/making-agents-fast-what-ive-learnt-over-the-last-12-months)  
 - `2026-12-08` | [🔗 The Five Dysfunctions of a Team](https://www.yellowduck.be/posts/the-five-dysfunctions-of-a-team)  
 - `2026-12-07` | [🔗 Building an AI-Native Engineering Org](https://www.yellowduck.be/posts/building-an-ai-native-engineering-org)  
-- `2026-12-07` | [🔗 A Better Way to Handle Select Behaviour](https://www.yellowduck.be/posts/a-better-way-to-handle-select-behaviour)  
-- `2026-12-07` | [🔗 Architectures That Enable Shared Code Ownership and Collaboration Across Many Teams](https://www.yellowduck.be/posts/architectures-that-enable-shared-code-ownership-and-collaboration-across-many-teams)  
 
 <!-- BLOG-POST-LIST:END -->
