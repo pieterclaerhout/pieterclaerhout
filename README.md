@@ -9,6 +9,9 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-11` | [🔗 Post mortem: Patching the PHP and Node.js Vulnerabilities](https://www.yellowduck.be/posts/post-mortem-patching-the-php-and-node-js-vulnerabilities)  
+- `2026-12-11` | [🔗 Are We Going Faster, Doc?](https://www.yellowduck.be/posts/are-we-going-faster-doc)  
+- `2026-12-11` | [🔗 Nothing Installs at Our Company Until It&#39;s a Week Old](https://www.yellowduck.be/posts/nothing-installs-at-our-company-until-its-a-week-old)  
 - `2026-12-10` | [🐥 Running a command on many SSH hosts from a Makefile &lpar;and the `$1` trap&rpar;](https://www.yellowduck.be/posts/running-a-command-on-many-ssh-hosts-from-a-makefile-and-the-1-trap)  
 - `2026-12-10` | [🔗 Exploring OTP Patterns for Agentic Workflows](https://www.yellowduck.be/posts/exploring-otp-patterns-for-agentic-workflows)  
 - `2026-12-10` | [🔗 Understanding the Ash Action Lifecycle](https://www.yellowduck.be/posts/understanding-the-ash-action-lifecycle)  
@@ -16,8 +19,5 @@
 - `2026-12-09` | [🔗 Getting Good at AI Takes Time and Practice](https://www.yellowduck.be/posts/getting-good-at-ai-takes-time-and-practice)  
 - `2026-12-09` | [🔗 Resending Is Cheap, Rebuilding Is Expensive](https://www.yellowduck.be/posts/resending-is-cheap-rebuilding-is-expensive)  
 - `2026-12-08` | [🐥 Diagnosing a Slow Phoenix Page with a Remote Shell, and Fixing It with a Cache](https://www.yellowduck.be/posts/diagnosing-a-slow-phoenix-page-with-a-remote-shell-and-fixing-it-with-a-cache)  
-- `2026-12-08` | [🔗 Making Agents Fast: What I&#39;ve Learnt over the Last 12 Months](https://www.yellowduck.be/posts/making-agents-fast-what-ive-learnt-over-the-last-12-months)  
-- `2026-12-08` | [🔗 The Five Dysfunctions of a Team](https://www.yellowduck.be/posts/the-five-dysfunctions-of-a-team)  
-- `2026-12-07` | [🔗 Building an AI-Native Engineering Org](https://www.yellowduck.be/posts/building-an-ai-native-engineering-org)  
 
 <!-- BLOG-POST-LIST:END -->
