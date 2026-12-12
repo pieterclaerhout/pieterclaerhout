@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-12` | [🔗 How software engineering is changing: A tale of two eras](https://www.yellowduck.be/posts/how-software-engineering-is-changing-a-tale-of-two-eras)  
 - `2026-12-11` | [🔗 Post mortem: Patching the PHP and Node.js Vulnerabilities](https://www.yellowduck.be/posts/post-mortem-patching-the-php-and-node-js-vulnerabilities)  
 - `2026-12-11` | [🔗 Are We Going Faster, Doc?](https://www.yellowduck.be/posts/are-we-going-faster-doc)  
 - `2026-12-11` | [🔗 Nothing Installs at Our Company Until It&#39;s a Week Old](https://www.yellowduck.be/posts/nothing-installs-at-our-company-until-its-a-week-old)  
@@ -18,6 +19,5 @@
 - `2026-12-09` | [🔗 How to Build a Command-Line Weather App with Python](https://www.yellowduck.be/posts/how-to-build-a-command-line-weather-app-with-python)  
 - `2026-12-09` | [🔗 Getting Good at AI Takes Time and Practice](https://www.yellowduck.be/posts/getting-good-at-ai-takes-time-and-practice)  
 - `2026-12-09` | [🔗 Resending Is Cheap, Rebuilding Is Expensive](https://www.yellowduck.be/posts/resending-is-cheap-rebuilding-is-expensive)  
-- `2026-12-08` | [🐥 Diagnosing a Slow Phoenix Page with a Remote Shell, and Fixing It with a Cache](https://www.yellowduck.be/posts/diagnosing-a-slow-phoenix-page-with-a-remote-shell-and-fixing-it-with-a-cache)  
 
 <!-- BLOG-POST-LIST:END -->
