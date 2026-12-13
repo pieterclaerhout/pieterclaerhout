@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-12` | [🐥 Caching feeds until the next publishing slot in Phoenix](https://www.yellowduck.be/posts/caching-feeds-until-the-next-publishing-slot-in-phoenix)  
+- `2026-12-12` | [🔗 The life of a Django request](https://www.yellowduck.be/posts/the-life-of-a-django-request)  
 - `2026-12-12` | [🔗 How software engineering is changing: A tale of two eras](https://www.yellowduck.be/posts/how-software-engineering-is-changing-a-tale-of-two-eras)  
 - `2026-12-11` | [🔗 Post mortem: Patching the PHP and Node.js Vulnerabilities](https://www.yellowduck.be/posts/post-mortem-patching-the-php-and-node-js-vulnerabilities)  
 - `2026-12-11` | [🔗 Are We Going Faster, Doc?](https://www.yellowduck.be/posts/are-we-going-faster-doc)  
@@ -17,7 +19,5 @@
 - `2026-12-10` | [🔗 Exploring OTP Patterns for Agentic Workflows](https://www.yellowduck.be/posts/exploring-otp-patterns-for-agentic-workflows)  
 - `2026-12-10` | [🔗 Understanding the Ash Action Lifecycle](https://www.yellowduck.be/posts/understanding-the-ash-action-lifecycle)  
 - `2026-12-09` | [🔗 How to Build a Command-Line Weather App with Python](https://www.yellowduck.be/posts/how-to-build-a-command-line-weather-app-with-python)  
-- `2026-12-09` | [🔗 Getting Good at AI Takes Time and Practice](https://www.yellowduck.be/posts/getting-good-at-ai-takes-time-and-practice)  
-- `2026-12-09` | [🔗 Resending Is Cheap, Rebuilding Is Expensive](https://www.yellowduck.be/posts/resending-is-cheap-rebuilding-is-expensive)  
 
 <!-- BLOG-POST-LIST:END -->
