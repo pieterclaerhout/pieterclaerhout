@@ -9,6 +9,9 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-13` | [🔗 Programming Is Art](https://www.yellowduck.be/posts/programming-is-art)  
+- `2026-12-13` | [🔗 Taming typography: Building a modern CSS reset](https://www.yellowduck.be/posts/taming-typography-building-a-modern-css-reset)  
+- `2026-12-13` | [🔗 The problem isn’t AI. It’s lazy creators](https://www.yellowduck.be/posts/the-problem-isnt-ai-its-lazy-creators)  
 - `2026-12-12` | [🐥 Caching feeds until the next publishing slot in Phoenix](https://www.yellowduck.be/posts/caching-feeds-until-the-next-publishing-slot-in-phoenix)  
 - `2026-12-12` | [🔗 The life of a Django request](https://www.yellowduck.be/posts/the-life-of-a-django-request)  
 - `2026-12-12` | [🔗 How software engineering is changing: A tale of two eras](https://www.yellowduck.be/posts/how-software-engineering-is-changing-a-tale-of-two-eras)  
@@ -16,8 +19,5 @@
 - `2026-12-11` | [🔗 Are We Going Faster, Doc?](https://www.yellowduck.be/posts/are-we-going-faster-doc)  
 - `2026-12-11` | [🔗 Nothing Installs at Our Company Until It&#39;s a Week Old](https://www.yellowduck.be/posts/nothing-installs-at-our-company-until-its-a-week-old)  
 - `2026-12-10` | [🐥 Running a command on many SSH hosts from a Makefile &lpar;and the `$1` trap&rpar;](https://www.yellowduck.be/posts/running-a-command-on-many-ssh-hosts-from-a-makefile-and-the-1-trap)  
-- `2026-12-10` | [🔗 Exploring OTP Patterns for Agentic Workflows](https://www.yellowduck.be/posts/exploring-otp-patterns-for-agentic-workflows)  
-- `2026-12-10` | [🔗 Understanding the Ash Action Lifecycle](https://www.yellowduck.be/posts/understanding-the-ash-action-lifecycle)  
-- `2026-12-09` | [🔗 How to Build a Command-Line Weather App with Python](https://www.yellowduck.be/posts/how-to-build-a-command-line-weather-app-with-python)  
 
 <!-- BLOG-POST-LIST:END -->
