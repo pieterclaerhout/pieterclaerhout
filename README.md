@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-16` | [🔗 AI-generated code is not free](https://www.yellowduck.be/posts/ai-generated-code-is-not-free)  
+- `2026-12-16` | [🔗 Mishka Document 0.0.1: Versioned docs engine for Phoenix LiveView](https://www.yellowduck.be/posts/mishka-document-0-0-1-versioned-docs-engine-for-phoenix-liveview)  
 - `2026-12-16` | [🔗 Is PostgreSQL Really Winning Part 2: The Evidence beyond the Rankings](https://www.yellowduck.be/posts/is-postgresql-really-winning-part-2-the-evidence-beyond-the-rankings)  
 - `2026-12-15` | [🔗 Code you didn&#39;t write](https://www.yellowduck.be/posts/code-you-didnt-write)  
 - `2026-12-15` | [🔗 GitHub formatter for Sobelow](https://www.yellowduck.be/posts/github-formatter-for-sobelow)  
@@ -17,7 +19,5 @@
 - `2026-12-14` | [🔗 Awesome repositories are no longer awesome](https://www.yellowduck.be/posts/awesome-repositories-are-no-longer-awesome)  
 - `2026-12-14` | [🔗 You’ll Need Nerves of Steel to Work with AI Agents](https://www.yellowduck.be/posts/youll-need-nerves-of-steel-to-work-with-ai-agents)  
 - `2026-12-13` | [🔗 Programming Is Art](https://www.yellowduck.be/posts/programming-is-art)  
-- `2026-12-13` | [🔗 Taming typography: Building a modern CSS reset](https://www.yellowduck.be/posts/taming-typography-building-a-modern-css-reset)  
-- `2026-12-13` | [🔗 The problem isn’t AI. It’s lazy creators](https://www.yellowduck.be/posts/the-problem-isnt-ai-its-lazy-creators)  
 
 <!-- BLOG-POST-LIST:END -->
