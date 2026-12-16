@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-16` | [🔗 Is PostgreSQL Really Winning Part 2: The Evidence beyond the Rankings](https://www.yellowduck.be/posts/is-postgresql-really-winning-part-2-the-evidence-beyond-the-rankings)  
 - `2026-12-15` | [🔗 Code you didn&#39;t write](https://www.yellowduck.be/posts/code-you-didnt-write)  
 - `2026-12-15` | [🔗 GitHub formatter for Sobelow](https://www.yellowduck.be/posts/github-formatter-for-sobelow)  
 - `2026-12-15` | [🔗 Attack of the vibe coded Photoshop clones](https://www.yellowduck.be/posts/attack-of-the-vibe-coded-photoshop-clones)  
@@ -18,6 +19,5 @@
 - `2026-12-13` | [🔗 Programming Is Art](https://www.yellowduck.be/posts/programming-is-art)  
 - `2026-12-13` | [🔗 Taming typography: Building a modern CSS reset](https://www.yellowduck.be/posts/taming-typography-building-a-modern-css-reset)  
 - `2026-12-13` | [🔗 The problem isn’t AI. It’s lazy creators](https://www.yellowduck.be/posts/the-problem-isnt-ai-its-lazy-creators)  
-- `2026-12-12` | [🐥 Caching feeds until the next publishing slot in Phoenix](https://www.yellowduck.be/posts/caching-feeds-until-the-next-publishing-slot-in-phoenix)  
 
 <!-- BLOG-POST-LIST:END -->
