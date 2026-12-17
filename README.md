@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-17` | [🔗 Elixir and Rust is a Good Mix](https://www.yellowduck.be/posts/elixir-and-rust-is-a-good-mix)  
 - `2026-12-17` | [🔗 How I Design Database Schemas as a Senior Developer for Better Results](https://www.yellowduck.be/posts/how-i-design-database-schemas-as-a-senior-developer-for-better-results)  
 - `2026-12-16` | [🔗 AI-generated code is not free](https://www.yellowduck.be/posts/ai-generated-code-is-not-free)  
 - `2026-12-16` | [🔗 Mishka Document 0.0.1: Versioned docs engine for Phoenix LiveView](https://www.yellowduck.be/posts/mishka-document-0-0-1-versioned-docs-engine-for-phoenix-liveview)  
@@ -18,6 +19,5 @@
 - `2026-12-15` | [🔗 Attack of the vibe coded Photoshop clones](https://www.yellowduck.be/posts/attack-of-the-vibe-coded-photoshop-clones)  
 - `2026-12-14` | [🐥 Serve any blog post as Markdown by appending `.md` to its URL](https://www.yellowduck.be/posts/serve-any-blog-post-as-markdown-by-appending-md-to-its-url)  
 - `2026-12-14` | [🔗 Awesome repositories are no longer awesome](https://www.yellowduck.be/posts/awesome-repositories-are-no-longer-awesome)  
-- `2026-12-14` | [🔗 You’ll Need Nerves of Steel to Work with AI Agents](https://www.yellowduck.be/posts/youll-need-nerves-of-steel-to-work-with-ai-agents)  
 
 <!-- BLOG-POST-LIST:END -->
