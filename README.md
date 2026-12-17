@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-17` | [🔗 How I Design Database Schemas as a Senior Developer for Better Results](https://www.yellowduck.be/posts/how-i-design-database-schemas-as-a-senior-developer-for-better-results)  
 - `2026-12-16` | [🔗 AI-generated code is not free](https://www.yellowduck.be/posts/ai-generated-code-is-not-free)  
 - `2026-12-16` | [🔗 Mishka Document 0.0.1: Versioned docs engine for Phoenix LiveView](https://www.yellowduck.be/posts/mishka-document-0-0-1-versioned-docs-engine-for-phoenix-liveview)  
 - `2026-12-16` | [🔗 Is PostgreSQL Really Winning Part 2: The Evidence beyond the Rankings](https://www.yellowduck.be/posts/is-postgresql-really-winning-part-2-the-evidence-beyond-the-rankings)  
@@ -18,6 +19,5 @@
 - `2026-12-14` | [🐥 Serve any blog post as Markdown by appending `.md` to its URL](https://www.yellowduck.be/posts/serve-any-blog-post-as-markdown-by-appending-md-to-its-url)  
 - `2026-12-14` | [🔗 Awesome repositories are no longer awesome](https://www.yellowduck.be/posts/awesome-repositories-are-no-longer-awesome)  
 - `2026-12-14` | [🔗 You’ll Need Nerves of Steel to Work with AI Agents](https://www.yellowduck.be/posts/youll-need-nerves-of-steel-to-work-with-ai-agents)  
-- `2026-12-13` | [🔗 Programming Is Art](https://www.yellowduck.be/posts/programming-is-art)  
 
 <!-- BLOG-POST-LIST:END -->
