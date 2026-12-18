@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-18` | [🔗 How I&#39;m Fighting the AI Brain Fry](https://www.yellowduck.be/posts/how-im-fighting-the-ai-brain-fry)  
+- `2026-12-18` | [🔗 Use Ash and Get an MCP for Free](https://www.yellowduck.be/posts/use-ash-and-get-an-mcp-for-free)  
 - `2026-12-18` | [🔗 Programming and fatigue](https://www.yellowduck.be/posts/programming-and-fatigue)  
 - `2026-12-17` | [🔗 How I Use AI &lpar;Oct 2026&rpar;](https://www.yellowduck.be/posts/how-i-use-ai-oct-2026)  
 - `2026-12-17` | [🔗 Elixir and Rust is a Good Mix](https://www.yellowduck.be/posts/elixir-and-rust-is-a-good-mix)  
@@ -17,7 +19,5 @@
 - `2026-12-16` | [🔗 Mishka Document 0.0.1: Versioned docs engine for Phoenix LiveView](https://www.yellowduck.be/posts/mishka-document-0-0-1-versioned-docs-engine-for-phoenix-liveview)  
 - `2026-12-16` | [🔗 Is PostgreSQL Really Winning Part 2: The Evidence beyond the Rankings](https://www.yellowduck.be/posts/is-postgresql-really-winning-part-2-the-evidence-beyond-the-rankings)  
 - `2026-12-15` | [🔗 Code you didn&#39;t write](https://www.yellowduck.be/posts/code-you-didnt-write)  
-- `2026-12-15` | [🔗 GitHub formatter for Sobelow](https://www.yellowduck.be/posts/github-formatter-for-sobelow)  
-- `2026-12-15` | [🔗 Attack of the vibe coded Photoshop clones](https://www.yellowduck.be/posts/attack-of-the-vibe-coded-photoshop-clones)  
 
 <!-- BLOG-POST-LIST:END -->
