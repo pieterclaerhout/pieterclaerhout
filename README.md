@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-19` | [🔗 The GenServer is a cache, Postgres is the queue](https://www.yellowduck.be/posts/the-genserver-is-a-cache-postgres-is-the-queue)  
+- `2026-12-19` | [🔗 The Plugin That Turns Your Claude Code into a Continuously Self-Improving Monster](https://www.yellowduck.be/posts/the-plugin-that-turns-your-claude-code-into-a-continuously-self-improving-monster)  
 - `2026-12-19` | [🔗 Simple feature flags in Elixir](https://www.yellowduck.be/posts/simple-feature-flags-in-elixir)  
 - `2026-12-18` | [🔗 How I&#39;m Fighting the AI Brain Fry](https://www.yellowduck.be/posts/how-im-fighting-the-ai-brain-fry)  
 - `2026-12-18` | [🔗 Use Ash and Get an MCP for Free](https://www.yellowduck.be/posts/use-ash-and-get-an-mcp-for-free)  
@@ -17,7 +19,5 @@
 - `2026-12-17` | [🔗 Elixir and Rust is a Good Mix](https://www.yellowduck.be/posts/elixir-and-rust-is-a-good-mix)  
 - `2026-12-17` | [🔗 How I Design Database Schemas as a Senior Developer for Better Results](https://www.yellowduck.be/posts/how-i-design-database-schemas-as-a-senior-developer-for-better-results)  
 - `2026-12-16` | [🔗 AI-generated code is not free](https://www.yellowduck.be/posts/ai-generated-code-is-not-free)  
-- `2026-12-16` | [🔗 Mishka Document 0.0.1: Versioned docs engine for Phoenix LiveView](https://www.yellowduck.be/posts/mishka-document-0-0-1-versioned-docs-engine-for-phoenix-liveview)  
-- `2026-12-16` | [🔗 Is PostgreSQL Really Winning Part 2: The Evidence beyond the Rankings](https://www.yellowduck.be/posts/is-postgresql-really-winning-part-2-the-evidence-beyond-the-rankings)  
 
 <!-- BLOG-POST-LIST:END -->
