@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-23` | [🔗 Why I Built Speechwave in Elixir &lpar;as a Rails Developer&rpar;](https://www.yellowduck.be/posts/why-i-built-speechwave-in-elixir-as-a-rails-developer)  
 - `2026-12-23` | [🔗 Reading Financial Documents with AI](https://www.yellowduck.be/posts/reading-financial-documents-with-ai)  
 - `2026-12-23` | [🔗 Type inference and narrowing with reverse arrows](https://www.yellowduck.be/posts/type-inference-and-narrowing-with-reverse-arrows)  
 - `2026-12-22` | [🔗 Why am I so tired if AI is doing all the work?](https://www.yellowduck.be/posts/why-am-i-so-tired-if-ai-is-doing-all-the-work)  
@@ -18,6 +19,5 @@
 - `2026-12-21` | [🔗 7 production habits we learned at Wix the hard way](https://www.yellowduck.be/posts/7-production-habits-we-learned-at-wix-the-hard-way)  
 - `2026-12-21` | [🔗 The Codebase Rewrite Is Back](https://www.yellowduck.be/posts/the-codebase-rewrite-is-back)  
 - `2026-12-20` | [🔗 AI usage generates a fragile codebase](https://www.yellowduck.be/posts/ai-usage-generates-a-fragile-codebase)  
-- `2026-12-20` | [🔗 Bad Ideas That Aren&#39;t Bad Anymore](https://www.yellowduck.be/posts/bad-ideas-that-arent-bad-anymore)  
 
 <!-- BLOG-POST-LIST:END -->
