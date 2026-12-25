@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-25` | [🔗 The Future of Software Engineering Is Boring](https://www.yellowduck.be/posts/the-future-of-software-engineering-is-boring)  
 - `2026-12-25` | [🔗 Nera - Erlang That Ships Like Go](https://www.yellowduck.be/posts/nera-erlang-that-ships-like-go)  
 - `2026-12-24` | [🔗 Building a typographic tester station &lpar;with Elixir&rpar;](https://www.yellowduck.be/posts/building-a-typographic-tester-station-with-elixir)  
 - `2026-12-24` | [🔗 Exporting large CSVs from Phoenix without exhausting memory or your database pool](https://www.yellowduck.be/posts/exporting-large-csvs-from-phoenix-without-exhausting-memory-or-your-database-pool)  
@@ -18,6 +19,5 @@
 - `2026-12-23` | [🔗 Type inference and narrowing with reverse arrows](https://www.yellowduck.be/posts/type-inference-and-narrowing-with-reverse-arrows)  
 - `2026-12-22` | [🔗 Why am I so tired if AI is doing all the work?](https://www.yellowduck.be/posts/why-am-i-so-tired-if-ai-is-doing-all-the-work)  
 - `2026-12-22` | [🔗 Two wings](https://www.yellowduck.be/posts/two-wings)  
-- `2026-12-22` | [🔗 Tuning Laravel Horizon](https://www.yellowduck.be/posts/tuning-laravel-horizon)  
 
 <!-- BLOG-POST-LIST:END -->
