@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-26` | [🔗 Migrating from GitHub to Codeberg](https://www.yellowduck.be/posts/migrating-from-github-to-codeberg)  
 - `2026-12-26` | [🔗 My Blog Posts Are 100% AI-Generated](https://www.yellowduck.be/posts/my-blog-posts-are-100-ai-generated)  
 - `2026-12-25` | [🔗 Releases as Code](https://www.yellowduck.be/posts/releases-as-code)  
 - `2026-12-25` | [🔗 The Future of Software Engineering Is Boring](https://www.yellowduck.be/posts/the-future-of-software-engineering-is-boring)  
@@ -18,6 +19,5 @@
 - `2026-12-24` | [🔗 How to Use Apple&#39;s FM CLI to Run On-Device LLMs From Python](https://www.yellowduck.be/posts/how-to-use-apples-fm-cli-to-run-on-device-llms-from-python)  
 - `2026-12-23` | [🔗 Why I Built Speechwave in Elixir &lpar;as a Rails Developer&rpar;](https://www.yellowduck.be/posts/why-i-built-speechwave-in-elixir-as-a-rails-developer)  
 - `2026-12-23` | [🔗 Reading Financial Documents with AI](https://www.yellowduck.be/posts/reading-financial-documents-with-ai)  
-- `2026-12-23` | [🔗 Type inference and narrowing with reverse arrows](https://www.yellowduck.be/posts/type-inference-and-narrowing-with-reverse-arrows)  
 
 <!-- BLOG-POST-LIST:END -->
