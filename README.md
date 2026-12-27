@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-27` | [🔗 10 lessons learned from 18+ years of bike commuting](https://www.yellowduck.be/posts/10-lessons-learned-from-18-years-of-bike-commuting)  
+- `2026-12-27` | [🔗 How to Speed Up CI in the Age of AI-Written Code](https://www.yellowduck.be/posts/how-to-speed-up-ci-in-the-age-of-ai-written-code)  
 - `2026-12-26` | [🔗 Making Django admin easier to use every day](https://www.yellowduck.be/posts/making-django-admin-easier-to-use-every-day)  
 - `2026-12-26` | [🔗 Migrating from GitHub to Codeberg](https://www.yellowduck.be/posts/migrating-from-github-to-codeberg)  
 - `2026-12-26` | [🔗 My Blog Posts Are 100% AI-Generated](https://www.yellowduck.be/posts/my-blog-posts-are-100-ai-generated)  
@@ -17,7 +19,5 @@
 - `2026-12-25` | [🔗 Nera - Erlang That Ships Like Go](https://www.yellowduck.be/posts/nera-erlang-that-ships-like-go)  
 - `2026-12-24` | [🔗 Building a typographic tester station &lpar;with Elixir&rpar;](https://www.yellowduck.be/posts/building-a-typographic-tester-station-with-elixir)  
 - `2026-12-24` | [🔗 Exporting large CSVs from Phoenix without exhausting memory or your database pool](https://www.yellowduck.be/posts/exporting-large-csvs-from-phoenix-without-exhausting-memory-or-your-database-pool)  
-- `2026-12-24` | [🔗 How to Use Apple&#39;s FM CLI to Run On-Device LLMs From Python](https://www.yellowduck.be/posts/how-to-use-apples-fm-cli-to-run-on-device-llms-from-python)  
-- `2026-12-23` | [🔗 Why I Built Speechwave in Elixir &lpar;as a Rails Developer&rpar;](https://www.yellowduck.be/posts/why-i-built-speechwave-in-elixir-as-a-rails-developer)  
 
 <!-- BLOG-POST-LIST:END -->
