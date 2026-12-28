@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-28` | [🔗 How to distribute a Rust app with Cargo, Homebrew, MSI, and WinGet](https://www.yellowduck.be/posts/how-to-distribute-a-rust-app-with-cargo-homebrew-msi-and-winget)  
 - `2026-12-27` | [🔗 Whiff 0.4.0 — File Sniffing for Elixir, Now on Rust Whiff 0.8.0](https://www.yellowduck.be/posts/https-www-reddit-com-r-elixir-comments-1xv9po1-whiff-040-file-sniffing-for-elixir-now-on-rust)  
 - `2026-12-27` | [🔗 10 lessons learned from 18+ years of bike commuting](https://www.yellowduck.be/posts/10-lessons-learned-from-18-years-of-bike-commuting)  
 - `2026-12-27` | [🔗 How to Speed Up CI in the Age of AI-Written Code](https://www.yellowduck.be/posts/how-to-speed-up-ci-in-the-age-of-ai-written-code)  
@@ -18,6 +19,5 @@
 - `2026-12-25` | [🔗 Releases as Code](https://www.yellowduck.be/posts/releases-as-code)  
 - `2026-12-25` | [🔗 The Future of Software Engineering Is Boring](https://www.yellowduck.be/posts/the-future-of-software-engineering-is-boring)  
 - `2026-12-25` | [🔗 Nera - Erlang That Ships Like Go](https://www.yellowduck.be/posts/nera-erlang-that-ships-like-go)  
-- `2026-12-24` | [🔗 Building a typographic tester station &lpar;with Elixir&rpar;](https://www.yellowduck.be/posts/building-a-typographic-tester-station-with-elixir)  
 
 <!-- BLOG-POST-LIST:END -->
