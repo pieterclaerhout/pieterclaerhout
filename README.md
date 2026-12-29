@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-29` | [🔗 Furka: a New Rendering Engine for RapidRAW](https://www.yellowduck.be/posts/furka-a-new-rendering-engine-for-rapidraw)  
 - `2026-12-29` | [🔗 When the Tool Comes First](https://www.yellowduck.be/posts/when-the-tool-comes-first)  
 - `2026-12-29` | [🔗 Infuse any API into Elixir: official-quality SDKs generated from OpenAPI specs](https://www.yellowduck.be/posts/infuse-any-api-into-elixir-official-quality-sdks-generated-from-openapi-specs)  
 - `2026-12-28` | [🔗 TIL: sudo Is “Superuser Do”](https://www.yellowduck.be/posts/sudo-is-superuser-do)  
@@ -18,6 +19,5 @@
 - `2026-12-27` | [🔗 10 lessons learned from 18+ years of bike commuting](https://www.yellowduck.be/posts/10-lessons-learned-from-18-years-of-bike-commuting)  
 - `2026-12-27` | [🔗 How to Speed Up CI in the Age of AI-Written Code](https://www.yellowduck.be/posts/how-to-speed-up-ci-in-the-age-of-ai-written-code)  
 - `2026-12-26` | [🔗 Making Django admin easier to use every day](https://www.yellowduck.be/posts/making-django-admin-easier-to-use-every-day)  
-- `2026-12-26` | [🔗 Migrating from GitHub to Codeberg](https://www.yellowduck.be/posts/migrating-from-github-to-codeberg)  
 
 <!-- BLOG-POST-LIST:END -->
