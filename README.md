@@ -9,6 +9,8 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2027-01-01` | [Handling sudo passwords over SSH](https://www.yellowduck.be/posts/handling-sudo-passwords-over-ssh)  
+- `2027-01-01` | [🔗 Rebuilding the Metabase MCP Server: Lessons for MCP Tool Design](https://www.yellowduck.be/posts/rebuilding-the-metabase-mcp-server-lessons-for-mcp-tool-design)  
 - `2027-01-01` | [🔗 Speeding up per-worktree infrastructure initialization](https://www.yellowduck.be/posts/speeding-up-per-worktree-infrastructure-initialization)  
 - `2026-12-31` | [🔗 Animate the Change Before Reviewing It](https://www.yellowduck.be/posts/animate-the-change-before-reviewing-it)  
 - `2026-12-31` | [🔗 Stop Being the Script](https://www.yellowduck.be/posts/stop-being-the-script)  
@@ -17,7 +19,5 @@
 - `2026-12-30` | [🔗 A Guide to Secure Elixir Package Updates](https://www.yellowduck.be/posts/a-guide-to-secure-elixir-package-updates)  
 - `2026-12-30` | [🔗 The Build of Jan’s OPEN × Rene Herse](https://www.yellowduck.be/posts/the-build-of-jans-open-x-rene-herse)  
 - `2026-12-29` | [🔗 Furka: a New Rendering Engine for RapidRAW](https://www.yellowduck.be/posts/furka-a-new-rendering-engine-for-rapidraw)  
-- `2026-12-29` | [🔗 When the Tool Comes First](https://www.yellowduck.be/posts/when-the-tool-comes-first)  
-- `2026-12-29` | [🔗 Infuse any API into Elixir: official-quality SDKs generated from OpenAPI specs](https://www.yellowduck.be/posts/infuse-any-api-into-elixir-official-quality-sdks-generated-from-openapi-specs)  
 
 <!-- BLOG-POST-LIST:END -->
