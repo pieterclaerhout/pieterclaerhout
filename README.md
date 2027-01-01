@@ -9,6 +9,7 @@
 
 ### 📩 Latest Blog Posts from [YellowDuck.be](https://www.yellowduck.be/)
 <!-- BLOG-POST-LIST:START -->
+- `2027-01-01` | [🔗 Speeding up per-worktree infrastructure initialization](https://www.yellowduck.be/posts/speeding-up-per-worktree-infrastructure-initialization)  
 - `2026-12-31` | [🔗 Animate the Change Before Reviewing It](https://www.yellowduck.be/posts/animate-the-change-before-reviewing-it)  
 - `2026-12-31` | [🔗 Stop Being the Script](https://www.yellowduck.be/posts/stop-being-the-script)  
 - `2026-12-31` | [🔗 Ampoule: One executable for your Elixir release](https://www.yellowduck.be/posts/ampoule-one-executable-for-your-elixir-release)  
@@ -18,6 +19,5 @@
 - `2026-12-29` | [🔗 Furka: a New Rendering Engine for RapidRAW](https://www.yellowduck.be/posts/furka-a-new-rendering-engine-for-rapidraw)  
 - `2026-12-29` | [🔗 When the Tool Comes First](https://www.yellowduck.be/posts/when-the-tool-comes-first)  
 - `2026-12-29` | [🔗 Infuse any API into Elixir: official-quality SDKs generated from OpenAPI specs](https://www.yellowduck.be/posts/infuse-any-api-into-elixir-official-quality-sdks-generated-from-openapi-specs)  
-- `2026-12-28` | [🔗 TIL: sudo Is “Superuser Do”](https://www.yellowduck.be/posts/sudo-is-superuser-do)  
 
 <!-- BLOG-POST-LIST:END -->
